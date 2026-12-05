@@ -1,290 +1,368 @@
 <!DOCTYPE html>
-<html lang="zh">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="shortcut icon" href="../favicon.ico">
-        <title>太阳系舰队 | 守卫人类文明</title>
-        <link rel="stylesheet" href="../others/animation.css">
-        <script src="../others/animation.js"></script>
-        <style>
-            body {
-                margin: 0 0;
-                background-color: rgb(15, 15, 15);
-            }
+<html lang="zh-Hans">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="theme-color" content="#06090e">
+		<title>太阳系舰队 | 守卫人类文明</title>
+		<meta name="description" content="太阳系舰队官方网站：危机纪元 204 年，亚洲、欧洲、北美三支舰队统辖自地球轨道至柯伊伯带的全部太空作战力量。">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="太阳系舰队 | 守卫人类文明">
+		<meta property="og:description" content="即使离开了地球，我们也仍然是人类文明的一份子。">
+		<meta property="og:image" content="../imgs/main1080p.png">
+		<link rel="shortcut icon" href="../favicon.ico">
+		<link rel="stylesheet" href="../others/style.css">
+	</head>
+	<body>
+		<a class="skip-link" href="#main">跳到主要内容</a>
 
-            #logo {
-                position: fixed;
-                margin-top: 10px;
-                margin-left: 10px;
-                text-decoration: none;
-                z-index: 1;
-                color: black;
-            }
-            #logo img {
-                width: 64px;
-            }
-            #logo_text {
-                position: fixed;
-                top: 10px;
-                left: 80px;
-                width: 60px;
-                text-align: center;
-                color: rgb(240, 240, 240);
-            }
-            #logo_text_1 {
-                font-size: 18px;
-            }
-            #logo_text_2 {
-                font-size: 24px;
-                letter-spacing: 3px;
-            }
-            nav {
-                position: fixed;
-                top: 0;
-                width: 100%;
-                height: 80px;
-                background-color: rgba(255, 255, 255, 0.05);
-            }
-            nav ul {
-                text-align: right;
-                margin-right: 20px;
-            }
-            nav ul li {
-                display: inline-block;
-                width: 150px;
-            }
-            nav ul li a {
-                font-size: 30px;
-                color: rgb(240, 240, 240);
-                transition: 0.5s;
-                text-decoration: none;
-            }
-            nav ul li a:hover{
-                color: white;
-            }
+		<header class="site-head">
+			<div class="wrap">
+				<a class="brand" href="index.html" aria-label="太阳系舰队首页">
+					<img src="../imgs/sf-logo%20-%20white.png" alt="" width="34" height="28">
+					<span class="brand__text">
+						<span class="brand__zh">太阳系舰队</span>
+						<span class="brand__en">Solar Fleet</span>
+					</span>
+				</a>
+				<nav class="site-nav" aria-label="主导航">
+					<a href="index.html" aria-current="page">首页</a>
+					<a href="development/index.html">形成</a>
+					<a href="government-organ/index.html">机关</a>
+					<a href="fleets/index.html">三大舰队</a>
+					<a href="emblem/index.html">徽标</a>
+					<a href="timeline/index.html">年表</a>
+					<a href="armament/index.html">武备</a>
+				</nav>
+				<div class="lang" aria-label="语言切换">
+					<a href="index.html" aria-current="true" lang="zh-Hans" hreflang="zh-Hans">中</a>
+					<a href="../en/index.html" lang="en" hreflang="en">EN</a>
+					<a href="../fr/index.html" lang="fr" hreflang="fr">FR</a>
+				</div>
+				<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="打开菜单">
+					<span></span>
+				</button>
+			</div>
+		</header>
 
-            #head img {
-                width: 100%;
-            }
-            #head p {
-                position: absolute;
-                top: 30vw;
-                left: 60vw;
-                font-size: 2vw;
-                color: rgb(240, 240, 240);
-            }
+		<div class="scrim"></div>
+		<aside class="drawer" id="drawer" aria-hidden="true" aria-label="导航菜单">
+			<div class="drawer__head">
+				<span class="drawer__title">Navigation</span>
+				<button class="drawer__close" type="button" aria-label="关闭菜单">×</button>
+			</div>
+			<nav aria-label="移动端主导航">
+				<a href="index.html" aria-current="page">首页 <span>01</span></a>
+				<a href="development/index.html">形成 <span>02</span></a>
+				<a href="government-organ/index.html">机关 <span>03</span></a>
+				<a href="fleets/index.html">三大舰队 <span>04</span></a>
+				<a href="emblem/index.html">徽标 <span>05</span></a>
+				<a href="timeline/index.html">年表 <span>06</span></a>
+				<a href="armament/index.html">武备 <span>07</span></a>
+			</nav>
+			<p class="drawer__label">联络与法务</p>
+			<nav aria-label="页脚导航">
+				<a href="contact/index.html">联系我们</a>
+				<a href="frequently-asked-questions/index.html">常见问题解答</a>
+				<a href="terms-of-use/index.html">使用条款</a>
+				<a href="copyright/index.html">版权所有</a>
+				<a href="sponsorship/index.html">赞助</a>
+			</nav>
+			<p class="drawer__label">Language</p>
+			<div class="lang">
+				<a href="index.html" aria-current="true" lang="zh-Hans">中</a>
+				<a href="../en/index.html" lang="en">EN</a>
+				<a href="../fr/index.html" lang="fr">FR</a>
+			</div>
+		</aside>
 
-            #time {
-                font-size: 2vw;
-                font-weight: bold;
-                color: rgb(240, 240, 240);
-                text-align: center;
-            }
-            #content {
-                color: rgb(240, 240, 240);
-                width: 75vw;
-                margin-left: 12.5vw;
-            }
-            #overview {
-                float: left
-            }
-            .articles {
-                background-color: rgb(30, 30, 30);
-                margin-left: 3vw;
-                margin-bottom: 3vw;
-                width: 15vw;
-                border-left: 2.8vw solid rgb(30, 30, 30);
-                border-right: 2.8vw solid rgb(30, 30, 30);
-                border-top: 0.01vw solid rgb(30, 30, 30);
-                border-bottom: 1vw solid rgb(30, 30, 30);
-                color: rgb(240, 240, 240);
-                float: left;
-            }
-            .articles p {
-                font-size: 18px;
-            }
-            .articles a {
-                text-decoration: none;
-                color: rgb(240, 240, 240);
-                background-color: rgb(15, 15, 15);
-                border-top: 10px solid rgb(15, 15, 15);
-                border-bottom: 10px solid rgb(15, 15, 15);
-                border-left: 20px solid rgb(15, 15, 15);
-                border-right: 20px solid rgb(15, 15, 15);
-                border-radius: 3px;
-                transition: 0.5s;
-                position: relative;
-                top: 0px;
-            }
-            .articles a:hover {
-                background-color: rgb(20, 20, 20);
-                border-top: 10px solid rgb(20, 20, 20);
-                border-bottom: 10px solid rgb(20, 20, 20);
-                border-left: 20px solid rgb(20, 20, 20);
-                border-right: 20px solid rgb(20, 20, 15);
-                color: white;
-                top: -5px;
-                box-shadow: 0px 1px rgba(0, 0, 0, 0.25);
-            }
+		<main id="main">
+			<section class="hero">
+				<div class="hero__media" aria-hidden="true"></div>
+				<div class="wrap hero__inner">
+					<div>
+						<p class="eyebrow">Crisis Era 204 · 舰队联席会议</p>
+						<h1 class="hero__title">
+							太阳系舰队
+							<small>Solar Fleet</small>
+						</h1>
+						<p class="hero__lead">
+							即使离开了地球，我们也仍然是人类文明的一份子。
+							自地球轨道至柯伊伯带前哨，亚洲、欧洲、北美三支舰队统辖着人类全部太空作战力量——它们的领土在太空中，它们的敌人也在太空中。
+						</p>
+						<div class="hero__actions">
+							<a class="btn btn--solid" href="development/index.html">读取舰队档案 <span class="btn__arrow">→</span></a>
+							<a class="btn" href="timeline/index.html">查阅纪元年表 <span class="btn__arrow">→</span></a>
+						</div>
+					</div>
 
-            #end {
-                background-color: black;
-                text-align: center;
-                color: rgb(240, 240, 240);
-                width: 100%;
-                height: 200px;
-                float: left;
-            }
-            #nav_end li {
-                margin-top: 50px;
-                display: inline-block;
-            }
-            #nav_end li a {
-                text-decoration: none;
-                color: rgb(240, 240, 240);
-            }
-            #end span a {
-                color: rgb(0, 123, 255);
-                text-decoration: none;
-            }
+					<aside class="console" aria-label="舰队时钟">
+						<div class="console__head">
+							<span>Fleet Clock</span>
+							<span class="console__led">Live</span>
+						</div>
+						<div class="console__body">
+							<div class="console__clock"><b data-fleet-year>204</b> 年 <span data-fleet-date>01 月 01 日</span></div>
+							<div class="console__clock"><span data-fleet-time>00:00:00</span> <span>UTC</span></div>
+							<div class="console__bar" aria-hidden="true"><i data-year-progress></i></div>
+							<div class="console__row"><span>距离末日战役</span><b class="is-alert" data-countdown>计算中</b></div>
+							<div class="console__row"><span>预计接触</span><b>危机纪元 208 年</b></div>
+							<div class="console__row"><span>战备等级</span><b>三级 · 黄色</b></div>
+							<div class="console__row"><span>纪元进度</span><b>204 / 208</b></div>
+						</div>
+					</aside>
+				</div>
+			</section>
 
-            @media only screen and (max-width: 1500px) {
-                .articles {
-                    width: 27.5vw;
-                }
-            }
-            @media only screen and (max-width: 750px) {
-                #logo {
-                    width: 100%;
-                }
-                #logo img {
-                    width: 48px;
-                    position: relative;
-                    left: 48%;
-                    transform: translate(-50%,0%);
-                }
-                #logo_text {
-                    display: none;
-                }
-                #nav {
-                    height: 60px;
-                }
-                #nav ul {
-                    display: none;
-                }
-                #head p {
-                    display: none;
-                }
-                #time {
-                    font-size: 4vw;
-                }
-                .articles {
-                    width: 65vw;
-                }
-            }
-            @media only screen and (min-width: 2281px) {  
-                #head img {
-                        background-image:url("../imgs/main4k.png");
-                }
-            }
-            @media only screen and (max-width: 2280px) {  
-                #head img {
-                        background-image:url("../imgs/main1080p.png");
-                }
-            }
-        </style>
-    </head>
-    <body>
-        
-        <a href="../index.html" target="_blank" rel="noopener noreferrer" id="logo">
-            <img src="../imgs/sf-logo - white.png" alt="sf-logo">
-            <div id="logo_text">
-                <span id="logo_text_1">太阳系</span>
-                <br>
-                <span style="font-size: 1px;">&nbsp;</span><span id="logo_text_2">舰队</span>
-            </div>
-        </a>
-        <nav id="nav">
-            <ul class="←">
-                <li><a href="../zh/index.html"><b>中文</b></a></li>
-                <li><a href="../en/index.html">English</a></li>
-                <li><a href="../fr/index.html">Français</a></li>
-            </ul>
-        </nav>
+			<div class="ticker" aria-label="舰队公报">
+				<div class="ticker__tag">公报</div>
+				<div class="ticker__track">
+					<a class="ticker__item" href="timeline/index.html"><b>204.11</b> 第九次舰队联席会议闭幕，常备军费与舰员轮换方案获通过</a>
+					<a class="ticker__item" href="fleets/index.html"><b>204.10</b> 亚洲舰队「长江」号完成柯伊伯带外侧三个月战备巡航</a>
+					<a class="ticker__item" href="armament/index.html"><b>204.09</b> 月球背面前哨站新增两座引力波监听阵列</a>
+					<a class="ticker__item" href="government-organ/index.html"><b>204.08</b> 联席会议通过《舰队法》第四修正案，明确舰队主权范围</a>
+					<a class="ticker__item" href="fleets/index.html"><b>204.07</b> 北美舰队完成第 12 次无工质推进实弹演练</a>
+					<a class="ticker__item" aria-hidden="true" href="timeline/index.html"><b>204.11</b> 第九次舰队联席会议闭幕，常备军费与舰员轮换方案获通过</a>
+					<a class="ticker__item" aria-hidden="true" href="fleets/index.html"><b>204.10</b> 亚洲舰队「长江」号完成柯伊伯带外侧三个月战备巡航</a>
+					<a class="ticker__item" aria-hidden="true" href="armament/index.html"><b>204.09</b> 月球背面前哨站新增两座引力波监听阵列</a>
+					<a class="ticker__item" aria-hidden="true" href="government-organ/index.html"><b>204.08</b> 联席会议通过《舰队法》第四修正案，明确舰队主权范围</a>
+					<a class="ticker__item" aria-hidden="true" href="fleets/index.html"><b>204.07</b> 北美舰队完成第 12 次无工质推进实弹演练</a>
+				</div>
+			</div>
 
-        <div id="head">
-            <img src="../imgs/main1080p.png" alt="main">
-            <p>即使离开了地球，<br>我们也仍然是人类文明的一份子。</p>
-        </div>
-        <div id="main">
-            <div style="height: 5vw;"></div>
-            <div id="time">现在是危机纪元204年<span id="presentMonth"></span>月<span id="presentDay"></span>日<span id="presentHours"></span>:<span id="presentMinutes"></span>:<span id="presentSeconds"></span>（协调世界时），<br>距离人类文明接触三体探测器的时间还剩大约一年。</div>
-            <script>
-                setInterval(function () {
-                    var presentDate = new Date();
-                    var presentMonth = presentDate.getUTCMonth() + 1;
-                    var presentDay = presentDate.getUTCDate();
-                    var presentHours = presentDate.getUTCHours();
-                    var presentMinutes = presentDate.getUTCMinutes();
-                    var presentSeconds = presentDate.getUTCSeconds();
-                    document.getElementById('presentMonth').innerHTML = presentMonth;
-                    document.getElementById('presentDay').innerHTML = presentDay;
-                    document.getElementById('presentHours').innerHTML = presentHours;
-                    document.getElementById('presentMinutes').innerHTML = presentMinutes;
-                    document.getElementById('presentSeconds').innerHTML = presentSeconds;
-                }, 1000);
-            </script>
-            <div style="height: 5vw;"></div>
+			<section class="sec" id="archive">
+				<div class="wrap">
+					<div class="sec-head">
+						<div>
+							<p class="eyebrow">Archive · 01</p>
+							<h2>舰队档案</h2>
+						</div>
+						<p>
+							从危机纪元初年各国仓促组建的太空军，到大低谷之后脱离母国的舰队国际，
+							再到今天悬于木星轨道之外的恒星级战舰——这里收录了舰队作为一个政治与军事实体，如何被一步步造出来。
+						</p>
+					</div>
 
-            <div id="content">
-                <div id="overview">
-                    <h1>概览</h1>
-                    <div class="articles">
-                        <h2>形成</h2>
-                        <hr>
-                        <p>危机纪元初期，各大国开始建立起其太空军以创立一个太空战争的理论体系。对于这种战争，当时的人们所知为零，所以这是一个艰巨的任务，也是最基础的工作，因为未来太空舰队的建设，是要以这个理论体系为基础的......</p>
-                        <br>
-                        <a href="development/index.html" target="_blank" rel="noopener noreferrer">立即阅读</a>
-                        <br>
-                        <br>
-                    </div>
-                    <div class="articles">
-                        <h2>机关</h2>
-                        <hr>
-                        <p>太阳系舰队主要机关为太阳系舰队联席会议。<br>危机纪元初期，联合国在打击地球三体组织的过程中，了解到了三体文明的存在。通过截获地球三体组织与三体文明的通讯记录,知道了智子已经到达地球，锁死了......</p>
-                        <br>
-                        <a href="government-organ/index.html" target="_blank" rel="noopener noreferrer">立即阅读</a>
-                        <br>
-                        <br>
-                    </div>
-                    <div class="articles">
-                        <h2>徽标</h2>
-                        <hr>
-                        <div style="text-align: center;">
-                            <img src="../imgs/sf-logo - white.png" alt="sf-logo" width="75%">
-                        </div>
-                        <p>太阳系舰队徽章的设计是一......</p>
-                        <br>
-                        <a href="" target="_blank" rel="noopener noreferrer">立即阅读</a>
-                        <br>
-                        <br>
-                    </div>
-                </div>
-            </div>
-        </div>
+					<div class="grid">
+						<a class="card reveal" href="development/index.html">
+							<span class="card__idx">FILE 01</span>
+							<h3>形成</h3>
+							<p>危机纪元初年，人们对太空战争所知为零。理论、编制、舰船，一切都要从空白中推演出来；大低谷之后，太空军脱离国家，成为独立的舰队国际。</p>
+							<span class="card__foot">阅读档案</span>
+						</a>
+						<a class="card reveal reveal--d1" href="government-organ/index.html">
+							<span class="card__idx">FILE 02</span>
+							<h3>机关</h3>
+							<p>太阳系舰队联席会议是名义上的最高指挥机构，从行星防御理事会演化而来；它只有协调功能，真正的权力握在三支舰队的统帅手中。</p>
+							<span class="card__foot">阅读档案</span>
+						</a>
+						<a class="card reveal reveal--d2" href="fleets/index.html">
+							<span class="card__idx">FILE 03</span>
+							<h3>三大舰队</h3>
+							<p>亚洲、欧洲、北美三支舰队，名称只标记起源地。每一支都拥有公元时代超级大国的实力，而它们的领土与主权都在太空中。</p>
+							<span class="card__foot">阅读档案</span>
+						</a>
+						<a class="card reveal reveal--d3" href="emblem/index.html">
+							<span class="card__idx">FILE 04</span>
+							<h3>徽标</h3>
+							<p>一枚徽标，一部简史：中心是太阳，三道轨道是行星际纵深，三个驻泊点是三支舰队互为犄角，箭头指向太阳系之外。</p>
+							<span class="card__foot">阅读档案</span>
+						</a>
+					</div>
+				</div>
+			</section>
 
-        <div id="end">
-            <ul id="nav_end">
-                <li><a href="contact/index.html">联系我们</a></li> |
-                <li><a href="copyright/index.html">版权所有</a></li> |
-                <li><a href="frequently-asked-questions/index.html">常见问题解答</a></li> |
-                <li><a href="terms-of-use/index.html">使用条款</a></li> |
-                <li><a href="sponsorship/index.html">赞助</a></li>
-            </ul>
-            <span>本站由<a href="https://langhai.tk/" target="_blank" rel="noopener noreferrer">螂海</a>个人运营</span>
-        </div>
-        
-    </body>
+			<section class="sec">
+				<div class="wrap">
+					<div class="sec-head">
+						<div>
+							<p class="eyebrow">Command · 02</p>
+							<h2>三支舰队</h2>
+						</div>
+						<div class="sec-head__aside">
+							<a class="card__foot" href="fleets/index.html">查看编制与防区</a>
+						</div>
+					</div>
+
+					<div class="fleets">
+						<article class="fleet" style="--fleet: #7cd4ff">
+							<div class="fleet__mark">亚</div>
+							<h3 class="fleet__name">亚洲舰队</h3>
+							<p class="fleet__en">Asia Fleet</p>
+							<dl>
+								<dt>防区</dt>
+								<dd>地球轨道 · 拉格朗日点 · 小行星带内侧</dd>
+								<dt>旗舰</dt>
+								<dd>「长江」号 恒星级战舰</dd>
+								<dt>兵力</dt>
+								<dd>恒星级战舰 712 艘 · 舰员 118 万</dd>
+							</dl>
+						</article>
+						<article class="fleet" style="--fleet: #f2a541">
+							<div class="fleet__mark">欧</div>
+							<h3 class="fleet__name">欧洲舰队</h3>
+							<p class="fleet__en">European Fleet</p>
+							<dl>
+								<dt>防区</dt>
+								<dd>小行星带外侧 · 木星轨道 · 拉格朗日集群</dd>
+								<dt>旗舰</dt>
+								<dd>「蓝色空间」号 恒星级战舰</dd>
+								<dt>兵力</dt>
+								<dd>恒星级战舰 689 艘 · 舰员 112 万</dd>
+							</dl>
+						</article>
+						<article class="fleet" style="--fleet: #67d99b">
+							<div class="fleet__mark">北</div>
+							<h3 class="fleet__name">北美舰队</h3>
+							<p class="fleet__en">North American Fleet</p>
+							<dl>
+								<dt>防区</dt>
+								<dd>木星外侧 · 土星轨道 · 柯伊伯带前哨</dd>
+								<dt>旗舰</dt>
+								<dd>「青铜时代」号 恒星级战舰</dd>
+								<dt>兵力</dt>
+								<dd>恒星级战舰 466 艘 · 舰员 82 万</dd>
+							</dl>
+						</article>
+					</div>
+
+					<div class="stats stats--flush">
+						<div class="stat reveal">
+							<div class="stat__num">1 867<em>艘</em></div>
+							<div class="stat__label">在役恒星级战舰</div>
+						</div>
+						<div class="stat reveal reveal--d1">
+							<div class="stat__num">312<em>万</em></div>
+							<div class="stat__label">在役舰员</div>
+						</div>
+						<div class="stat reveal reveal--d2">
+							<div class="stat__num">27<em>座</em></div>
+							<div class="stat__label">前沿基地与前哨站</div>
+						</div>
+						<div class="stat reveal reveal--d3">
+							<div class="stat__num">3<em>层</em></div>
+							<div class="stat__label">环日防御圈</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="sec">
+				<div class="wrap">
+					<div class="sec-head">
+						<div>
+							<p class="eyebrow">Bulletin · 03</p>
+							<h2>舰队要闻</h2>
+						</div>
+						<p>联席会议档案与公共关系处定期发布舰队动态。以下条目为危机纪元 204 年度的公开记录。</p>
+					</div>
+
+					<div class="grid grid--2">
+						<a class="card card--feature reveal" href="government-organ/index.html">
+							<span class="card__idx">危机纪元 204 年 11 月</span>
+							<h3>第九次联席会议闭幕</h3>
+							<p>三支舰队统帅与各成员国代表就常备军费分摊、舰员轮换周期与联合演习日程达成一致。会议同时决定，将「末日战役」预案的推演范围扩大至木星轨道以外。</p>
+							<span class="card__foot">阅读机关档案</span>
+						</a>
+						<a class="card reveal reveal--d1" href="armament/index.html">
+							<span class="card__idx">危机纪元 204 年 09 月</span>
+							<h3>引力波监听阵列第二期投用</h3>
+							<p>月球背面前哨站新增两座监听阵列，覆盖太阳系黄道面外侧三成的天区。舰队技术委员会称，其灵敏度足以分辨一光年外的引力波扰动。</p>
+							<span class="card__foot">阅读武备档案</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="sec">
+				<div class="wrap">
+					<div class="sec-head">
+						<div>
+							<p class="eyebrow">Threat · 04</p>
+							<h2>威胁档案</h2>
+						</div>
+						<p>舰队条例规定，所有现役舰员必须熟悉以下两类威胁的基本特征。它们是这场战争真正的对手。</p>
+					</div>
+
+					<div class="grid grid--2">
+						<a class="card reveal" href="armament/index.html#droplet">
+							<span class="chip chip--threat">威胁 · 一级</span>
+							<h3>水滴</h3>
+							<p>强互作用力宇宙探测器。表面绝对光滑，由被锁死的强相互作用力构成，人类现有的一切武器对其无效。它曾在三十分钟内击穿两千艘恒星级战舰。</p>
+							<span class="card__foot">查看威胁档案</span>
+						</a>
+						<a class="card reveal reveal--d1" href="armament/index.html#sophon">
+							<span class="chip chip--threat">威胁 · 持续</span>
+							<h3>智子</h3>
+							<p>被二维展开并蚀刻成电路的质子。它锁死了人类的基础物理研究，也在对整个人类文明进行全频段监听——舰队的一切通讯，对它都是透明的。</p>
+							<span class="card__foot">查看威胁档案</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="sec sec--tight">
+				<div class="wrap">
+					<div class="panel">
+						<div class="panel__head">
+							<span>Notice</span>
+							<span>危机纪元 204 年 · 档案与公共关系处</span>
+						</div>
+						<div class="panel__body">
+							<p class="panel__note">
+								舰队不招募志愿者，也不接受个人捐赠。凡以「太阳系舰队」名义募兵、募款或出售纪念品者，均为冒用。
+								如发现可疑通讯或冒名站点，请通过<a href="contact/index.html">联络处</a>报告。
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-foot">
+			<div class="wrap">
+				<div class="foot__main">
+					<div class="foot__brand">
+						<img src="../imgs/sf-logo%20-%20white.png" alt="" width="40" height="33">
+						<p>
+							太阳系舰队 · 非官方设定站。本站以刘慈欣《三体》的世界观为骨架，
+							除原著已述内容外，舰船、编制与纪年资料均为爱好者推演补写，不代表任何官方设定。
+						</p>
+					</div>
+					<div class="foot__col">
+						<h4>舰队档案</h4>
+						<ul>
+							<li><a href="development/index.html">形成</a></li>
+							<li><a href="government-organ/index.html">机关</a></li>
+							<li><a href="fleets/index.html">三大舰队</a></li>
+							<li><a href="emblem/index.html">徽标</a></li>
+							<li><a href="timeline/index.html">大事年表</a></li>
+							<li><a href="armament/index.html">舰船武备</a></li>
+						</ul>
+					</div>
+					<div class="foot__col">
+						<h4>联络</h4>
+						<ul>
+							<li><a href="contact/index.html">联系我们</a></li>
+							<li><a href="frequently-asked-questions/index.html">常见问题解答</a></li>
+							<li><a href="sponsorship/index.html">赞助与支持</a></li>
+						</ul>
+					</div>
+					<div class="foot__col">
+						<h4>法务</h4>
+						<ul>
+							<li><a href="terms-of-use/index.html">使用条款</a></li>
+							<li><a href="copyright/index.html">版权所有</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="foot__bar">
+					<span>© 危机纪元 204 年 · 太阳系舰队联席会议 档案与公共关系处</span>
+					<span>非商业同人作品 · 由 <a href="https://XJLanghai.github.io/" target="_blank" rel="noopener noreferrer">螂海</a> 运营</span>
+				</div>
+			</div>
+		</footer>
+
+		<script src="../others/app.js"></script>
+	</body>
 </html>

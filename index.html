@@ -1,181 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="shortcut icon" href="favicon.ico">
-        <title>Welcome to the Solar Fleet</title>
-        <link rel="stylesheet" href="others/animation.css">
-        <script src="others/animation.js"></script>
-        <style>
-            body {
-                margin: 0px;
-            }
-            a {
-                text-decoration: none;
-            }
+<html lang="zh-Hans">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="theme-color" content="#0b0d10">
+		<title>太阳系舰队 | 即使离开了地球，我们也仍然是人类文明的一份子</title>
+		<meta name="description" content="太阳系舰队（Solar Fleet）非官方设定站：危机纪元纪年、舰队形成史、联席会议机关、三大舰队、舰船武备与大事年表。">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="太阳系舰队 | Solar Fleet">
+		<meta property="og:description" content="即使离开了地球，我们也仍然是人类文明的一份子。">
+		<meta property="og:image" content="imgs/main1080p.png">
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="others/style.css">
+	</head>
+	<body class="landing">
+		<div class="landing__bg" aria-hidden="true"></div>
 
-            #typing {
-                position: absolute;
-                color: rgb(240, 240, 240);
-                right: 100px;
-                top: 10vw;
-                font-family: sourcecodepro;
-                font-size: 2vw;
-                text-shadow: 2px 2px rgb(77, 77, 77);
-            }
-            #typing div {
-                font-size: 4vw;
-            }
-            #cursor {
-                font-family: sourcecodepro;
-                font-size: 3vw;
-                color: rgb(240, 240, 240);
-                position: absolute;
-                top: 16.25vw;
-                right: 120px;
-            }
-            #main {
-                background-color: rgba(255, 255, 255, 0.8);
-                height: 100vh;
-                width: 25vw;
-                margin-left: 10vw;
-                text-align: center;
-            }
-            .lang {
-                background-color: rgb(77, 77, 77);
-                margin: 0 auto;
-                width: 10vw;
-                border:3px solid rgb(77, 77, 77);
-                transition: 0.5s;
-            }
-            .lang:hover {
-                background-color: rgb(240, 240, 240);
-                border: 3px solid skyblue;
-            }
-            .lang a div {
-                color: rgb(240, 240, 240);
-                transition: 0.5s;
-                height: 3.3vw;
-                display: flex; 
-                justify-content: center; 
-                align-items: center; 
-            }
-            .lang a div:hover {
-                color: rgb(77, 77, 77);
-            }
-            
-            @font-face {
-                font-family: sourcecodepro;
-                src: url("fonts/SourceCodePro-Regular.ttf");
-            }
-            @media only screen and (max-width: 1000px) {
-                #main {
-                    width: 60vw;
-                    margin: 0 auto;
-                }
-                .lang {
-                    width: 20vw;
-                }
-                .lang a div {
-                    height: 5vw;
-                }
-                #typing {
-                    display: none;
-                }
-            }
-            @media only screen and (max-width: 750px) {
-                #main {
-                    width: 75vw;
-                    margin: 0 auto;
-                }
-                .lang {
-                    width: 40vw;
-                }
-                .lang a div {
-                    height: 10vw;
-                }
-            }
-            @media only screen and (min-width: 2281px) {  
-                #bg {
-                        background-image:url("imgs/bg4k.png");
-                        background-size: 180vh 100vh;
-                        background-repeat: no-repeat;
-                        background-position-x: center;
-                }
-            }
-            @media only screen and (max-width: 2280px) {  
-                #bg {
-                        background-image:url("imgs/bg1080p.png");
-                        background-size: 180vh 100vh;
-                        background-repeat: no-repeat;
-                        background-position-x: center;
-                }
-            }
+		<main class="landing__stage">
+			<div class="landing__panel">
+				<img src="imgs/sf-logo.png" alt="太阳系舰队徽标" width="76" height="64">
+				<h1>太阳系舰队</h1>
+				<p class="landing__sub">Solar Fleet&nbsp;&nbsp;·&nbsp;&nbsp;危机纪元 204 年</p>
+				<div class="landing__rule"></div>
 
-        </style>
-        <script>
-            function mouseOver_zh(){
-                document.getElementById("tex-zh").innerHTML = "你好";
-            }
-            function mouseOut_zh(){
-                document.getElementById("tex-zh").innerHTML = "中文";
-            }
-            function mouseOver_en(){
-                document.getElementById("tex-en").innerHTML = "Hello";
-            }
-            function mouseOut_en(){
-                document.getElementById("tex-en").innerHTML = "English";
-            }
-            function mouseOver_fr(){
-                document.getElementById("tex-fr").innerHTML = "Bonjour";
-            }
-            function mouseOut_fr(){
-                document.getElementById("tex-fr").innerHTML = "Français";
-            }
-        </script>
-    </head>
-    <body>
-        <div id="bg">
-            <div id="typing">From here, head to a People's Space Force - <br><div>the Solar Fleet.&nbsp;</div></div>
-            <script>
-                var str_tp = "From here, head to a People's Space Force - <br><div>the Solar Fleet.";
-                var i_tp = 0;
-                function typing() {
-                    var divTyping = document.getElementById("typing");
-                    if (i_tp <= str_tp.length) {
-                        divTyping.innerHTML = str_tp.slice(0, i_tp++) + "_";
-                        setTimeout("typing()", 200);
-                    }
-                    else {
-                        divTyping.innerHTML = str_tp + "&nbsp;</div>";
-                    }
-                }
-                typing();
-            </script>
-            <div id="main" class="↑">
-                <div style="height: 2vw;"></div>
-                <img src="imgs/sf-logo.png" alt="spaceforce-logo" width="102px">
-                <div style="height: 2vw;"></div>
-                <div class="lang">
-                    <a href="zh/index.html">
-                        <div id="tex-zh" onmouseover="mouseOver_zh()" onmouseout="mouseOut_zh()">中文</div>
-                    </a>
-                </div>
-                <div style="height: 2vw;"></div>
-                <div class="lang">
-                    <a href="en/index.html">
-                        <div id="tex-en" onmouseover="mouseOver_en()" onmouseout="mouseOut_en()">English</div>
-                    </a>
-                </div>
-                <div style="height: 2vw;"></div>
-                <div class="lang">
-                    <a href="fr/index.html">
-                        <div id="tex-fr" onmouseover="mouseOver_fr()" onmouseout="mouseOut_fr()">Français</div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </body>
+				<nav class="landing__list" aria-label="选择语言">
+					<a class="landing__item" href="zh/index.html" hreflang="zh-Hans" lang="zh-Hans">
+						<b>中文</b>
+						<span>ZH&nbsp;/&nbsp;进入</span>
+					</a>
+					<a class="landing__item" href="en/index.html" hreflang="en" lang="en">
+						<b>English</b>
+						<span>EN&nbsp;/&nbsp;Enter</span>
+					</a>
+					<a class="landing__item" href="fr/index.html" hreflang="fr" lang="fr">
+						<b>Français</b>
+						<span>FR&nbsp;/&nbsp;Entrer</span>
+					</a>
+				</nav>
+
+				<p class="landing__note">
+					本站为刘慈欣《三体》世界观下的非商业同人设定站，与版权方无隶属关系。
+					站内纪年、编制与舰船资料除原著已述内容外，均为爱好者推演补写。
+				</p>
+			</div>
+
+			<p class="landing__type" data-type="From here, head to a People's Space Force —|the Solar Fleet.">
+				From here, head to a People's Space Force —
+				<em>the Solar Fleet.</em>
+			</p>
+		</main>
+
+		<div class="landing__meta">
+			<span>SOLAR FLEET&nbsp;&nbsp;·&nbsp;&nbsp;非官方同人站点&nbsp;&nbsp;·&nbsp;&nbsp;UNOFFICIAL FAN PROJECT</span>
+			<span data-fleet-full>危机纪元 204 年 01 月 01 日 00:00:00 UTC</span>
+		</div>
+
+		<script src="others/app.js"></script>
+	</body>
 </html>

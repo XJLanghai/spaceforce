@@ -1,169 +1,208 @@
 <!DOCTYPE html>
-<html lang="zh">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="shortcut icon" href="../../favicon.ico">
-        <title>机关 - 太阳系舰队</title>
-        <link rel="stylesheet" href="../../others/animation.css">
-        <style>
-            body {
-                margin: 0px;
-                background-color: rgb(15, 15, 15);
-            }
+<html lang="zh-Hans">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="theme-color" content="#06090e">
+		<title>机关 | 太阳系舰队</title>
+		<meta name="description" content="从行星防御理事会到太阳系舰队联席会议：一个只有协调权的机构，如何成为横跨三十亿公里疆域的名义最高机关。">
+		<meta property="og:type" content="article">
+		<meta property="og:title" content="机关 | 太阳系舰队">
+		<meta property="og:description" content="联席会议记录历史，统帅决定历史。">
+		<meta property="og:image" content="../../imgs/main1080p.png">
+		<link rel="shortcut icon" href="../../favicon.ico">
+		<link rel="stylesheet" href="../../others/style.css">
+	</head>
+	<body>
+		<a class="skip-link" href="#main">跳到主要内容</a>
 
-            #logo {
-                position: absolute;
-                margin-top: 10px;
-                margin-left: 10px;
-                text-decoration: none;
-                z-index: 1;
-                color: black;
-            }
-            #logo img {
-                width: 64px;
-            }
-            #logo_text {
-                position: absolute;
-                top: 0px;
-                left: 70px;
-                width: 60px;
-                text-align: center;
-                color: rgb(240, 240, 240);
-            }
-            #logo_text_1 {
-                font-size: 18px;
-            }
-            #logo_text_2 {
-                font-size: 24px;
-                letter-spacing: 3px;
-            }
-            nav {
-                position: absolute;
-                top: 0;
-                width: 100%;
-                height: 80px;
-                background-color: rgba(255, 255, 255, 0.05);
-            }
-            nav ul {
-                text-align: right;
-                margin-right: 20px;
-            }
-            nav ul li {
-                display: inline-block;
-                width: 150px;
-            }
-            nav ul li a {
-                font-size: 30px;
-                color: rgb(240, 240, 240);
-                transition: 0.5s;
-                text-decoration: none;
-            }
-            nav ul li a:hover{
-                color: white;
-            }
-            #nav_line {
-                position: absolute;
-                margin-top: 80px;
-                width: 100%;
-            }
+		<header class="site-head">
+			<div class="wrap">
+				<a class="brand" href="../index.html" aria-label="太阳系舰队首页">
+					<img src="../../imgs/sf-logo%20-%20white.png" alt="" width="34" height="28">
+					<span class="brand__text">
+						<span class="brand__zh">太阳系舰队</span>
+						<span class="brand__en">Solar Fleet</span>
+					</span>
+				</a>
+				<nav class="site-nav" aria-label="主导航">
+					<a href="../index.html">首页</a>
+					<a href="../development/index.html">形成</a>
+					<a href="../government-organ/index.html" aria-current="page">机关</a>
+					<a href="../fleets/index.html">三大舰队</a>
+					<a href="../emblem/index.html">徽标</a>
+					<a href="../timeline/index.html">年表</a>
+					<a href="../armament/index.html">武备</a>
+				</nav>
+				<div class="lang" aria-label="语言切换">
+					<a href="../government-organ/index.html" aria-current="true" lang="zh-Hans" hreflang="zh-Hans">中</a>
+					<a href="../../en/government-organ/index.html" lang="en" hreflang="en">EN</a>
+					<a href="../../fr/government-organ/index.html" lang="fr" hreflang="fr">FR</a>
+				</div>
+				<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="打开菜单"><span></span></button>
+			</div>
+		</header>
 
-            #main {
-                width: 80vw;
-                margin: 0px auto;
-                color: rgb(240, 240, 240);
-            }
-            #path a {
-                color: lightgray;
-            }
+		<div class="scrim"></div>
+		<aside class="drawer" id="drawer" aria-hidden="true" aria-label="导航菜单">
+			<div class="drawer__head">
+				<span class="drawer__title">Navigation</span>
+				<button class="drawer__close" type="button" aria-label="关闭菜单">×</button>
+			</div>
+			<nav aria-label="移动端主导航">
+				<a href="../index.html">首页 <span>01</span></a>
+				<a href="../development/index.html">形成 <span>02</span></a>
+				<a href="../government-organ/index.html" aria-current="page">机关 <span>03</span></a>
+				<a href="../fleets/index.html">三大舰队 <span>04</span></a>
+				<a href="../emblem/index.html">徽标 <span>05</span></a>
+				<a href="../timeline/index.html">年表 <span>06</span></a>
+				<a href="../armament/index.html">武备 <span>07</span></a>
+			</nav>
+			<p class="drawer__label">联络与法务</p>
+			<nav aria-label="页脚导航">
+				<a href="../contact/index.html">联系我们</a>
+				<a href="../frequently-asked-questions/index.html">常见问题解答</a>
+				<a href="../terms-of-use/index.html">使用条款</a>
+				<a href="../copyright/index.html">版权所有</a>
+				<a href="../sponsorship/index.html">赞助</a>
+			</nav>
+			<p class="drawer__label">Language</p>
+			<div class="lang">
+				<a href="../government-organ/index.html" aria-current="true" lang="zh-Hans">中</a>
+				<a href="../../en/government-organ/index.html" lang="en">EN</a>
+				<a href="../../fr/government-organ/index.html" lang="fr">FR</a>
+			</div>
+		</aside>
 
-            #end {
-                background-color: black;
-                text-align: center;
-                color: rgb(240, 240, 240);
-                width: 100%;
-                height: 200px;
-                float: left;
-            }
-            #nav_end li {
-                margin-top: 50px;
-                display: inline-block;
-            }
-            #nav_end li a {
-                text-decoration: none;
-                color: rgb(240, 240, 240);
-            }
-            #end span a {
-                color: rgb(0, 123, 255);
-                text-decoration: none;
-            }
+		<main id="main" class="doc">
+			<div class="wrap">
+				<header class="doc__head">
+					<nav class="crumbs" aria-label="面包屑">
+						<a href="../index.html">首页</a><span>/</span>
+						<a href="../index.html#archive">舰队档案</a><span>/</span>
+						<span aria-current="page">机关</span>
+					</nav>
+					<h1 class="doc__title">机关<small>Command of the Fleet</small></h1>
+					<p class="doc__meta">
+						<span>档案编号 <b>SF-ARC-02</b></span>
+						<span>归档 <b>危机纪元 204 年 11 月</b></span>
+						<span>密级 <b>公开</b></span>
+					</p>
+				</header>
 
-            @media only screen and (max-width: 750px) {
-                #logo {
-                    width: 100%;
-                }
-                #logo img {
-                    width: 48px;
-                    position: relative;
-                    left: 48%;
-                    transform: translate(-50%,0%);
-                }
-                #logo_text {
-                    display: none;
-                }
-                #nav {
-                    height: 60px;
-                }
-                #nav ul {
-                    display: none;
-                }
-                #nav_line {
-                    margin-top: 60px;
-                }
-            }
-        </style>
-    </head>
-    <body>
-        <a href="../../index.html" target="_blank" rel="noopener noreferrer" id="logo">
-            <img src="../../imgs/sf-logo - white.png" alt="spaceforce-logo">
-            <div id="logo_text">
-                <span id="logo_text_1">太阳系</span>
-                <br>
-                <span style="font-size: 1px;">&nbsp;</span><span id="logo_text_2">舰队</span>
-            </div>
-        </a>
-        <nav id="nav">
-            <ul class="←">
-                <li><a href="../../zh/development/index.html"><b>中文</b></a></li>
-                <li><a href="../../en/development/index.html">English</a></li>
-                <li><a href="../../fr/development/index.html">Français</a></li>
-            </ul>
-        </nav>
-        <hr id="nav_line">
+				<div class="doc__layout">
+					<aside class="toc" aria-label="本页目录">
+						<p class="toc__title">Contents</p>
+						<ol>
+							<li><a href="#s1">一、前身</a></li>
+							<li><a href="#s2">二、改组</a></li>
+							<li><a href="#s3">三、组成与表决</a></li>
+							<li><a href="#s4">四、它不能做什么</a></li>
+							<li><a href="#s5">五、五个下设机构</a></li>
+							<li><a href="#s6">六、权力在哪里</a></li>
+						</ol>
+					</aside>
 
-        <div style="height: 100px;"></div>
-        <div id="main">
-            <h1>概览 | 机关</h1>
-            <p id="path"><a href="../index.html" target="_blank" rel="noopener noreferrer">首页</a> > <a href="../index.html#overview" target="_blank" rel="noopener noreferrer">概览</a> > <a href="index.html" target="_blank" rel="noopener noreferrer">机关</a></p>
-            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;太阳系舰队主要机关为太阳系舰队联席会议。</p>
-            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;危机纪元初期，联合国在打击地球三体组织的过程中，了解到了三体文明的存在。通过截获地球三体组织与三体文明的通讯记录，知道了智子已经到达地球，锁死了人类科学研究的工具；知道了智子正在对人类进行全方位监听；知道了上千艘三体太空舰队正在向太阳系驶来，人类开始陷入恐慌，各国政府空前团结，在联合国的架构下以联合国安全理事会为前身成立了行星防御理事会，研究对策以应对三体文明的侵袭。</p>
-            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;大低谷时期，随着太空军的独立，行星防御理事会逐渐演化为太阳系舰队联合会议，是太阳系舰队名义上的最高指挥机构，但与联合国的情况一样，只有协调功能，没有实际权力。</p>
-            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;舰队的实际权力掌握在各舰队的统帅手中。</p>
-        </div>
+					<div class="prose">
+						<p class="lede">
+							太阳系舰队的最高机关，是一个没有军队指挥权的会议厅。它由三支舰队的统帅与各成员国代表组成，
+							能通过决议、能批准预算、能代表舰队对外发言——唯独不能下令让任何一艘战舰开火。
+						</p>
 
-        <div style="height: 50vh;"></div>
+						<h2 id="s1">一、前身</h2>
+<p>危机纪元 3 年，联合国在打击地球三体组织的过程中确认了三体文明的存在，也确认了另外几件事：智子已经抵达太阳系，锁死了人类科学研究的工具；智子正在对全人类进行全方位监听；上千艘三体战舰正在向太阳系驶来。</p>
+<p>恐慌之后是空前的团结。联合国安全理事会改组出自己的执行机构——行星防御理事会。它最初的使命是「研究对策」：如何拦截、如何预警、如何在一个被监视的世界里做保密工作。它没有自己的舰队，只有各国的太空军向它派出联络官。</p>
+<p>这种安排在大低谷中被彻底改变。当地面上的国家连自己都顾不上的时候，轨道上的那些人必须自己决定很多事。</p>
 
-        <div id="end">
-            <ul id="nav_end">
-                <li><a href="../contact/index.html">联系我们</a></li> |
-                <li><a href="../copyright/index.html">版权所有</a></li> |
-                <li><a href="../frequently-asked-questions/index.html">常见问题解答</a></li> |
-                <li><a href="../terms-of-use/index.html">使用条款</a></li> |
-                <li><a href="../sponsorship/index.html">赞助</a></li>
-            </ul>
-            <span>本站由<a href="https://langhai.tk/" target="_blank" rel="noopener noreferrer">螂海</a>个人运营</span>
-        </div>
-        
-    </body>
+						<h2 id="s2">二、改组</h2>
+<p>危机纪元 62 年，太空军独立，三大舰队成立。次年，行星防御理事会正式改组为太阳系舰队联席会议。</p>
+<p>改名的实质是权力让渡：各成员国交出对太空军的直接指挥权，换来在联席会议中的席位与表决权。而舰队交出的是「对外宣战」的权力——它由联合国大会掌握。这是一次双方都不满意的交换，也因此维持了两百多年。</p>
+
+						<h2 id="s3">三、组成与表决</h2>
+<p>联席会议成员分为两类：三支舰队的统帅，与各成员国代表。统帅拥有提案权与否决权，成员国代表拥有财政与人事上的分量。会议设轮值主席，由三支舰队轮流产生，任期一年——这个设计的目的很明确：不让任何一支舰队长期把持议程。</p>
+<p>重大事项需三分之二多数通过：宣战与停战、舰队法的修订、跨舰队联合演习的授权、以及纪元档案的解密。日常事务按简单多数处理。</p>
+
+						<h2 id="s4">四、它不能做什么</h2>
+<p>这是理解这个机关的关键。它不能直接命令舰队开火，作战指令只能由各舰队统帅部下达；它不能向地球社会征税，舰队经费来自成员国分摊与太空产业收益；它不能干涉地球社会内部事务，这一条写在联合国宪章里；它也不能任免舰队统帅，那属于各舰队内部的晋升序列。</p>
+<p>但它依然重要。预算、演习、对外代表、档案、以及「三支舰队必须共同承认的规则」，都只能在这里产生。一个只做协调的机构，恰恰是唯一能让三支实力相当的舰队坐在同一张桌子前的机构。</p>
+
+						<h2 id="s5">五、五个下设机构</h2>
+<p>联席会议下设五个常设机构，负责把决议变成可执行的事务。</p>
+						<table>
+							<thead>
+								<tr><th>机构</th><th>职能</th><th>主官称谓</th></tr>
+							</thead>
+							<tbody>
+								<tr><td>档案与公共关系处</td><td>纪元档案的编纂与解密、对外公报、本站的维护方</td><td>处长</td></tr>
+								<tr><td>舰队法务处</td><td>舰队法解释、跨舰队司法管辖、战俘与平民事务</td><td>总法务官</td></tr>
+								<tr><td>技术委员会</td><td>装备标准、舰船适航认证、武器试验授权</td><td>主任委员</td></tr>
+								<tr><td>战略推演局</td><td>假设性战争推演、预案编制、末日战役推演</td><td>局长</td></tr>
+								<tr><td>后勤总署</td><td>跨舰队补给、轨道船坞调度、太空电梯运行</td><td>总署长</td></tr>
+							</tbody>
+						</table>
+
+						<h2 id="s6">六、权力在哪里</h2>
+<p>舰队的实际权力掌握在各舰队的统帅手中。统帅部对所属舰队的作战、人事、后勤拥有最终决定权；在战时，统帅部的命令优先于联席会议的任何决议——只要该命令不违反舰队法。</p>
+<p>因此，联席会议的会议记录读起来总是克制而冗长，而统帅部的命令总是很短。档案处的一位前任处长留下过一句被反复引用的话：</p>
+						<blockquote>
+							<p>联席会议记录历史，统帅决定历史。</p>
+						</blockquote>
+
+						<div class="note">
+							<b>档案按语</b>
+							本页据《舰队法》第四修正案（危机纪元 204 年 8 月通过）及联席会议第九次会议记录整理。各机构现任主官姓名不在公开档案之列。
+						</div>
+					</div>
+				</div>
+
+				<nav class="pager" aria-label="上一篇与下一篇">
+					<a href="../development/index.html"><span>上一篇</span><strong>形成</strong></a>
+					<a href="../fleets/index.html"><span>下一篇</span><strong>三大舰队</strong></a>
+				</nav>
+			</div>
+		</main>
+
+		<footer class="site-foot">
+			<div class="wrap">
+				<div class="foot__main">
+					<div class="foot__brand">
+						<img src="../../imgs/sf-logo%20-%20white.png" alt="" width="40" height="33">
+						<p>太阳系舰队 · 非官方设定站。本站以刘慈欣《三体》的世界观为骨架，除原著已述内容外，舰船、编制与纪年资料均为爱好者推演补写，不代表任何官方设定。</p>
+					</div>
+					<div class="foot__col">
+						<h4>舰队档案</h4>
+						<ul>
+							<li><a href="../development/index.html">形成</a></li>
+							<li><a href="../government-organ/index.html">机关</a></li>
+							<li><a href="../fleets/index.html">三大舰队</a></li>
+							<li><a href="../emblem/index.html">徽标</a></li>
+							<li><a href="../timeline/index.html">大事年表</a></li>
+							<li><a href="../armament/index.html">舰船武备</a></li>
+						</ul>
+					</div>
+					<div class="foot__col">
+						<h4>联络</h4>
+						<ul>
+							<li><a href="../contact/index.html">联系我们</a></li>
+							<li><a href="../frequently-asked-questions/index.html">常见问题解答</a></li>
+							<li><a href="../sponsorship/index.html">赞助与支持</a></li>
+						</ul>
+					</div>
+					<div class="foot__col">
+						<h4>法务</h4>
+						<ul>
+							<li><a href="../terms-of-use/index.html">使用条款</a></li>
+							<li><a href="../copyright/index.html">版权所有</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="foot__bar">
+					<span>© 危机纪元 204 年 · 太阳系舰队联席会议 档案与公共关系处</span>
+					<span>非商业同人作品 · 由 <a href="https://XJLanghai.github.io/" target="_blank" rel="noopener noreferrer">螂海</a> 运营</span>
+				</div>
+			</div>
+		</footer>
+
+		<script src="../../others/app.js"></script>
+	</body>
 </html>

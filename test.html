@@ -1,27 +1,28 @@
 <!DOCTYPE html>
-<html>
-   <head>
-      <title>HTML blink Tag</title>
-   </head>
-   <body>
-    <div id="blink">闪烁的文字</div>
-
-    <script language="javascript">
-    
-    function changeColor(){
-    
-    var color="black|rgba(0, 0, 0, 0)";
-    
-    color=color.split("|");
-    
-    document.getElementById("blink").style.color=color[parseInt(Math.random() *
-    
-    color.length)];
-    
-    }
-    
-    setInterval("changeColor()",200);
-    
-    </script>
-   </body>
+<html lang="zh-Hans">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="robots" content="noindex">
+		<title>页面已迁移 | 太阳系舰队</title>
+		<meta http-equiv="refresh" content="0; url=zh/index.html">
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="others/style.css">
+	</head>
+	<body>
+		<main class="doc doc--center" id="main">
+			<div class="wrap">
+				<h1 class="doc__title doc__title--center">页面已迁移<small>This page has moved</small></h1>
+				<div class="prose prose--center">
+					<p class="lede">原先的测试页已并入正式站点，正在跳转到中文首页。</p>
+					<p>如果没有自动跳转，请点击下面的链接。</p>
+					<div class="doc__actions">
+						<a class="btn btn--solid" href="zh/index.html">进入中文站 <span class="btn__arrow">→</span></a>
+						<a class="btn" href="en/index.html">English site <span class="btn__arrow">→</span></a>
+						<a class="btn" href="fr/index.html">Site français <span class="btn__arrow">→</span></a>
+					</div>
+				</div>
+			</div>
+		</main>
+	</body>
 </html>

@@ -1,0 +1,1 @@
+Leftover from a harness write test — safe to delete.
